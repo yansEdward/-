@@ -53,12 +53,8 @@
 1.4.3. 自家拥有2000万成本的鲤鱼塘<br>
 
 ## 1.5. 绮风实际上的身份：<br>
-绮风（知乎名）/绮锂（b站）/硅锂碳（b站），是一个有组织的诈骗团伙，通过知乎、b站伪装成红色三代，股神，内部人员，贩卖信息焦虑，将受骗者引进知识星球，微信群等私域进行收费，甚至引导受骗者贷款付费进群。团伙核心成员，黄珑，1985年出生，福建三明大田/清流人，母亲开烟酒店（苏记商行），大田职专毕业，曾经从事直播行业，在2014年因负债被法院强制执行，家里的比亚迪被抵扣4万元，2022年负债16万被冻结。在2021-2025年从事电诈行业，至少累计诈骗500-1000万元。<br>
-<img width="267" height="186" alt="image" src="https://github.com/user-attachments/assets/7699c5ed-18e2-42a5-b2b8-df67cceedec0" />
-<img width="243" height="189" alt="image" src="https://github.com/user-attachments/assets/771484d6-d2ba-41f0-9235-fa5f9b2122b1" />
+绮风（知乎名）/绮锂（b站）/硅锂碳（b站），是一个有组织的诈骗团伙，通过知乎、b站伪装成红色三代，股神，内部人员，贩卖信息焦虑，将受骗者引进知识星球，微信群等私域进行收费，甚至引导受骗者贷款付费进群。团伙核心成员，黄珑，2000年出生，福建三明大田人，母亲开烟酒店（苏记商行），大田职专毕业，曾经从事直播行业，期间存在负债。在2021-2025年从事电诈行业，至少累计诈骗500-1000万元。<br>
 
->清流县农村信用合作联社、黄珑等财保非诉财产保全审查非诉保全审查裁定书:https://wenshu.court.gov.cn/website/wenshu/181107ANFZ0BXSK4/index.html?docId=XLrP06vRhcEwrFY7Q2GAuCwfdL7wYfVfSGYMLnrQo4vwUOMWA/5X2WI3IS1ZgB82lOz3Fw0na1EzfOUg8meMPArJtR2OLOlkoRYe11VTykRaKZGXEirlDswWOnj32nSA<br>
->查建斌与黄珑民间借贷执行裁定书:https://wenshu.court.gov.cn/website/wenshu/181107ANFZ0BXSK4/index.html?docId=PAToVzfjJQN72Vuii5k4Psb5fUAsXY2iqNO62cHK5PsTjI8IgMxybWI3IS1ZgB82lOz3Fw0na1EzfOUg8meMPArJtR2OLOlkoRYe11VTykRaKZGXEirlDjBjkr4LSl/x
 1. 学历和专业能力：中专学历，数学很差回答经常出现基本错误。不会使用基本的电脑软件和搜索引擎，回答不是炒冷饭就是复制别人的，却反过来说自己先发的，图片很多都是风牛马不相及的东西，比如拿政府培训公开的日常伪造所谓的内部信息，后面会详细论述<br>
 2. 家庭背景：无红色背景，直播经常被断，知乎星球的东西也是经常被删<br>
 3. 对常识和数字没有概念，比如一个县的烟酒收入堪比本地gdp，每月2万生活费却买不起苹果手机<br>
@@ -212,3 +208,4 @@ https://www.zhihu.com/question/666164888/answer/3617123613
 
 # 附录
 绮风回答合集：https://pan.baidu.com/s/1gy0MXe8gvBSd_9VPmDKAoQ?pwd=hdr8
+
